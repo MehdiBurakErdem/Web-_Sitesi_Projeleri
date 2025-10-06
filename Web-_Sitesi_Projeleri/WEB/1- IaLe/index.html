@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="Eng">
+    <head>
+        <meta charset="utf-8">
+        <meta name="description" content="Learning English with a website">
+        <meta name="keywords" content="English, learn, easy, with a website, learning laungage,IalE">
+        <title> IalE </title>
+        <style>
+            /* z-index değeri büyük olan önde gözkür genel de - + yaz*/
+            /* display kutunun içine sğdır gini block yapıyosun buyutuyosun veya etrafında kileri alıyorsun inline block veya none yapabilirsin */
+            body{
+                background-image: url(foto/background.jpg);
+                background-size: 1400px;
+                background-repeat:repeat-y;
+                background-position: center;
+                background-color:black;
+            }
+
+            #sayfa{
+                border-style:solid;
+                border-width: 1px;
+                width: 900px;
+                height: 1245px;
+                margin: auto;
+                background-color: darkgray;
+
+            }
+            /* 1. Kısım */
+            #Banner{
+                border-style: solid;
+                border-width: 1px;
+                height: 100px;
+                width: 900px;
+                margin: auto;
+            }
+            #logo{
+                margin: 5px;
+                float:left ;
+            }
+            #anabaslık{
+                font-family:'Times New Roman', Times, serif;
+                width: 500px;
+                float: left;
+                text-align: center;
+                height: 80px;
+                margin-top: 10px;
+                color: darkred;
+                background-color: antiquewhite;
+                border-radius: 10px;
+            }
+            h1 #KucukBaslık{
+                font-size: 25px;
+                text-decoration: overline;
+                text-decoration-color:burlywood;
+                font-style: italic;
+            }
+            #üstil{
+                list-style-type: none;
+                border-style: groove;
+                width: 240px;
+                height: 38px;
+                float: right;
+                position: relative;
+                top: 37px;
+                right: 10px;
+            }
+            li.iletlink{
+                float: right;
+                margin-right: 26px;
+                margin-top:4px
+            }
+            #iletlogo{
+                height: 30px;
+            }
+            #iletbaslık{
+                border-width: 1px;
+                width: 235px;
+                padding: 1px 4px;
+                height: 24px;
+                float: right;
+                font-size:medium;
+                position: relative;
+                top: -70px;
+                right: 25px;
+                background-color: antiquewhite;
+                border-radius: 10px;
+
+            }
+            #iletlink:hover{
+                background-color: red;
+            }
+            #iletlink:active{
+                background-color: blue;
+            }
+
+
+            /* 2.KISIM  */
+
+            #navigate{
+                border-width: 1px;
+                height: 50px;
+                width: 898px;
+                margin: auto;
+                background-color: antiquewhite;
+            }
+            #ortamenu{
+                margin: auto;
+                height: 40px;
+                width: 440px;
+                list-style-type: none;
+                text-align: center;
+            }
+            li.ortamenu{
+                float: left;
+                padding: 0px 10px;
+            }
+            #ortalink:hover{
+                color:darkorange;
+                text-decoration:underline;
+                text-decoration-color:burlywood;
+            }
+
+            /* 3. Kısım*/
+            #yanmenu{
+                border-style: solid;
+                border-color: antiquewhite;
+                background-color: burlywood;
+                width: 137px;
+                height: 170px;
+                position: fixed;
+                float: top;
+                margin: 50px 3px;
+                border-radius: 10px;
+            }
+            #yanmenü{
+                border-style: solid;
+                border-color: antiquewhite;
+                background-color: burlywood;
+                width: 137px;
+                height: 170px;
+                position: fixed;
+                float: top;
+                top: 330px;
+                margin: 90px 3px;
+                border-radius: 10px;
+            } 
+            #yanmenüü{
+                border-style: solid;
+                border-color: antiquewhite;
+                background-color: burlywood;
+                width: 137px;
+                height: 170px;
+                position: fixed;
+                float: top;
+                top: 500px;
+                margin: 130px 3px;
+                border-radius: 10px;
+            }
+
+            /* 4. Kısım*/
+            #ıcerik{
+                border-style: solid;
+                border-width: 2px;
+                background-color: burlywood;
+                width: 730px;
+                height: 1015px;
+                position: relative;
+                left: 150px;
+                margin: 4px 4px 4px 1px;
+            }
+
+            #Altbaslık1{
+                    font-family:Georgia, 'Times New Roman', Times, serif;
+                    color:midnightblue;
+                    padding: 2px;
+                    font-size: 40px;
+                    text-align: center;
+                    text-decoration: underline;
+            }
+
+            #yanyana1{
+                width: 730px;
+                margin: auto;
+            }
+            #Gırıs1{
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                text-indent: 10px;
+                font-weight: bolder;
+                line-height: 25px;
+            }
+            #Gırıs1foto{
+                float: right;
+                padding: 0px 5px 0px 3px;
+            }
+
+            #TRANS{
+                padding: 2px;
+                margin: 0px;
+                text-align: center;
+                text-transform: capitalize;
+                font-family: cursive;
+                font-weight: bolder;
+                box-shadow: 3px 3px 20px  midnightblue inset;
+            }
+
+            #Altbaslık2{
+                    font-family:Georgia, 'Times New Roman', Times, serif;
+                    color:midnightblue;
+                    padding: 0px;
+                    font-size: 40px;
+                    text-align: center;
+                    text-decoration: underline;
+            }
+
+            #yanyana2{
+                width: 730px;
+                margin: auto;
+            }
+            #Gırıs2{
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                text-indent: 10px;
+                font-weight: bolder;
+                line-height: 25px;
+            }
+            #Gırıs2foto{
+                float: left;
+                padding: 0px 3px 0px 5px;
+            }
+      
+            /* 5.Kısım */
+            #altkısım{
+                border-style: solid;
+                width: 797px;
+                height: 50px;
+                margin: auto;
+                background-color: antiquewhite;
+            }     
+
+            .ıtalıc{
+                font-style: italic;
+                font-weight: bolder;
+                text-align: center;
+            }
+            p #saka{
+                font-size: 10px;
+                position: relative;
+                bottom: 20px;
+                left: 650px;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="sayfa">
+            <header id="Banner">
+                <img id="logo" src="foto/benim.jpeg" height="90px">
+                <h1 id="anabaslık"> I am learning English <br><span id="KucukBaslık"> &#160;&#160;* By The Website * &#160;&#160; </span></h1>
+                <ul id="üstil">
+                    <li class="iletlink"><a id="iletlink" href="https://www.youtube.com/@andikgundikisler4895"><img id="iletlogo" src="foto/youtube logo.png" title="YouTube Hesabı" alt="YouTube Hesabı"></a></li>
+                    <li class="iletlink"><a id="iletlink" href="https://wa.me/5522052003"                     ><img id="iletlogo" src="foto/whatsapp_logo.png" title="WhatsApp Hesabı" alt="WhatsApp Hesabı"></a></li>
+                    <li class="iletlink"><a id="iletlink" href="https://www.facebook.com/mehdiburak.erdem.90"><img id="iletlogo" src="foto/Facebook logo.png" title="Facebook Hesabı" alt="Facebook Hesabı"></a></li>
+                    <li class="iletlink"><a id="iletlink" href="https://www.instagram.com/mehdi_burak_erdem/"><img id="iletlogo" src="foto/Instagram logo.png" title="Instagram Hesabı" alt="Instagram Hesabı"></a> </li>
+                </ul>
+            <h2 id="iletbaslık"> -- Bizimle iletişime geçmek için -- </h2>
+            </header>
+            <nav id="navigate">
+                <ul id="ortamenu">
+                    <li class="ortamenu"><a id="ortalink" href="index.html">Ana Sayfa</a></li>
+                    <li class="ortamenu"><a id="ortalink" href="kurlar.html">Kurlar</a></li>
+                    <li class="ortamenu"><a id="ortalink" href="sbs.html">Seviye Belirleme Sınavı</a></li>
+                    <li class="ortamenu"><a id="ortalink" href="kitaplar.html">Kitaplar</a></li>
+                    
+                </ul>
+            </nav>
+
+            <aside id="yanmenu"> 
+                <ul>
+                    <li>Mehdi</li><li>Burak</li><li>Erdem</li><li>Mehdi</li><li>Burak</li><li>Erdem</li><li>Mehdi</li><li>Burak</li>
+                </ul>
+            </aside>
+            <aside id="yanmenü"> 
+                <ul>
+                    <li>Mehdi</li><li>Burak</li><li>Erdem</li><li>Mehdi</li><li>Burak</li><li>Erdem</li><li>Mehdi</li><li>Burak</li>
+                </ul>
+            </aside>
+            <aside id="yanmenüü"> 
+                <ul>
+                    <li>Mehdi</li><li>Burak</li><li>Erdem</li><li>Mehdi</li><li>Burak</li><li>Erdem</li><li>Mehdi</li><li>Burak</li>
+                </ul>
+            </aside>
+
+
+            <article id="ıcerik">       
+                <h2 id="Altbaslık1"> Bu Websitesinin Amacı </h2>
+                <div id="yanyana1">
+                    <img id="Gırıs1foto" src="foto/motivasyon1 photo.jpg" alt="You can do anything. Just get up and do it." title="Yazılanları oku!!" width="350px">
+                    <p id="Gırıs1">"IalE" yani I am learning English bu websitesinin asıl amacı size ingilizceyi öğretmek, siz farkında olmadan ingilizce öğreneceksiniz.Peki ama nasıl? Bu site sizi ingilizceye maruz bırakacak, siz istesenizde istemeseniz  de bu site ile ingilizce öğrenebileceksiniz. Tek yapmanız gereken SBS(Seviye Belirleme Sınavı) girip size uygun olan seviyeden başlayıp sitenin yönlendirdiği şekilde akışa uymak. İnanmak başarmanın yarısıdır, kendine inan, yapabileceklerine inan ve o herkesin kolayca öğrendiği dili sen de öğren. Gerçek amaç bir dilin öğrenilmesi için ona maruz kalınması gerektiğini ve gerekeni yaptığında olan şeyleri sana göstermek.<br> ** İngilizce öğrenirken belirli seviyeye kadar Türkçeyle öğreneceğiz ama asıl gelişme o seviyeden sonra olucak **<br> Hoşgeldin 🙋🏽 </p>
+                </div> 
+                
+                <hr>
+                <h1 id="TRANS"> &#160; ↕ &#160; ↕ &#160; ↕ &#160; ↕ &#160; ↕ &#160; ↕ &#160; Translate &#160; ↕ &#160; ↕ &#160; ↕ &#160; ↕ &#160; ↕ &#160; ↕ </h1>
+                <hr>
+                <h2 id="Altbaslık2"> This Website's Target </h2>
+                <div id="yanyana2">
+                    <img id="Gırıs2foto" src="foto/motivasyon1 photo.jpg" alt="You can do anything. Just get up and do it." title="Read the post!!" width="350px">
+                    <p id="Gırıs2">"IalE" yani I am learning English bu websitesinin asıl amacı size ingilizceyi öğretmek, siz farkında olmadan ingilizce öğreneceksiniz.Peki ama nasıl? Bu site sizi ingilizceye maruz bırakacak, siz istesenizde istemeseniz  de bu site ile ingilizce öğrenebileceksiniz. Tek yapmanız gereken SBS(Seviye Belirleme Sınavı) girip size uygun olan seviyeden başlayıp sitenin yönlendirdiği şekilde akışa uymak. İnanmak başarmanın yarısıdır, kendine inan, yapabileceklerine inan ve o herkesin kolayca öğrendiği dili sen de öğren. Gerçek amaç bir dilin öğrenilmesi için ona maruz kalınması gerektiğini ve gerekeni yaptığında olan şeyleri sana göstermek.<br> ** İngilizce öğrenirken belirli seviyeye kadar Türkçeyle öğreneceğiz ama asıl gelişme o seviyeden sonra olucak **<br> Welcome 🙋🏽 </p>
+                </div>
+
+            </article>
+
+
+            <footer id="altkısım">
+                <p class="ıtalıc"> © 2018 – 2023 - Tüm Hakları Saklıdır</p>
+                <p> <sub id="saka">Mehdi Burak Erdem güvencesiyle :) </sub></p>
+            </footer>
+        </div>
+    </body>
+</html>

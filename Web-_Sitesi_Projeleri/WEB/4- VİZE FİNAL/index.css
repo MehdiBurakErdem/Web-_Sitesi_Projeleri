@@ -1,0 +1,109 @@
+body{
+    background-color: rgb(255, 186, 96);
+
+}
+#bigcontent{
+    background-color: antiquewhite;
+    box-shadow: 5px 5px 3px rgb(255, 237, 213),
+                -5px -5px 3px rgb(255, 237, 213),
+                5px -5px 3px rgb(255, 237, 213),
+                -5px 5px 3px rgb(255, 237, 213);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: min-content;
+}
+#baslik{
+    margin: 4px 2px ;
+    text-align: center;
+    color:darkblue;
+    background-color: rgb(185, 220, 255) ;
+    padding: 4px 1px;
+    border: 1px solid darkblue;
+    
+}
+#tablea{
+    margin: auto;
+    width: max-content;
+}
+.formel_1{
+    background-color:steelblue ;
+    padding: 3px;
+    box-shadow: 1px 1px 1px rgb(185, 211, 231),
+    -1px -1px 1px rgb(185, 211, 231),
+    1px -1px 1px rgb(185, 211, 231),
+    -1px 1px 1px rgb(185, 211, 231);
+    font-size: large;
+    font-weight: lighter;
+}
+.formel{
+    font-size: large;
+    background-color: whitesmoke;
+    padding: 3px;
+    box-shadow: 1px 1px 1px rgb(254, 168, 92),
+    -1px -1px 1px rgb(254, 168, 92),
+    1px -1px 1px rgb(254, 168, 92),
+    -1px 1px 1px rgb(254, 168, 92);
+}
+.formin2 {
+    margin: 2px;
+    background-color: white;
+}
+.formin22{width: 170px;
+    margin: 2px;
+}
+ul{ 
+    list-style-type: none;
+    margin: auto;
+    margin: 4px;
+    padding: 0px;
+}
+.formel_button{
+    margin: 1px;
+    padding: 0px;
+    font-size: large;
+    font-weight: lighter;
+}
+#button{
+    color:darkblue;
+    margin: 2px 1px ;
+    background-color: rgb(185, 220, 255) ;
+    padding: 7px 7px;
+    width: 48%;
+    border: 0.5px solid darkblue;
+} 
+#hr{
+    display: none;
+}
+.sol , .gort{
+    float: left;
+
+    color:darkblue;
+    background-color: rgb(185, 220, 255) ;
+    padding: 3px;
+    border: 1px solid darkblue;
+    border-right: 0px;
+    border-radius: 5px 0px 0px 5px;
+    width: 47%;
+}
+.sol2 , .gort2{
+    float: left;
+
+    text-align: right;
+    background-color: rgb(185, 220, 255) ;
+    padding: 3px;
+    border: 1px solid darkblue;
+    border-left: 0px;
+    border-radius: 0px 5px 5px 0px;
+    width: 46%;
+}
+.gort , .gort2{
+    margin-top: 2vh;
+    color: rgb(209, 34, 34);
+    font-weight: bold;
+}
+li{
+    display: none;
+}
+

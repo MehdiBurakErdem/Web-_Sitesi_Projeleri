@@ -1,0 +1,172 @@
+*{
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+
+.col-1{width: 8.33%;}
+.col-2{width: 16.66%;}
+.col-3{width: 25%;}
+.col-4{width: 33.33%;}
+.col-5{width: 41.66%;}
+.col-6{width: 50%;}
+.col-7{width: 58.33%;}
+.col-8{width: 66.66%;}
+.col-9{width: 75%;}
+.col-10{width: 83.33%;}
+.col-11{width: 91.66%;}
+.col-12{width: 100%;}
+
+[class*="col-"] { float: left;}
+
+.row::after {content: ""; 
+    clear: both; 
+    display: table; 
+}
+
+@media screen and (max-width=768px)
+{ [class*="col-"] {width: 100%;} }
+
+/* Evet şimdi diğer kodlara geçebiliriz */
+
+
+/* HEADER KISMI */
+#headerkısmı{ background-color: rgb(251, 251, 251); box-shadow: 0px 5px 5px rgb(213, 213, 213) ;  position: fixed;}
+
+#conteiner {  margin-left: 5%;}
+
+/*#bmi_logo{ }*/
+#hmb_iconu {float: right; text-align: center; padding-top: 4px; padding-right: 4px;}
+
+#hosyazısı { width: auto; padding: 4px; margin-top: 3%; text-align: center; border: solid 5px red; }
+#hesapi {float: right; margin-top: 1%;}
+
+
+/* İÇERİK KISMI */ 
+#acontein {margin-left: 8.33%; margin-top: 10%; ;}
+#tıklayınız{ text-decoration: none;}
+#tıklayınız:hover{ text-decoration: underline; }
+#tıklayınız:visited{ color:#005aff}
+
+#acontein h2{ width: max-content;   display: inline;}
+
+/* Daire */
+.circle1 { float: right; display: inline; width: 20px; height: 20px; border-radius: 50%; background-color: #c7d8f6; margin-top: 5px; }
+
+.circle2 {
+    float: right;
+    display: inline;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #F5EDC2;
+    margin-top: 5px;
+}
+
+.circle3 { float: right; display: inline; width: 20px; height: 20px; border-radius: 50%; background-color: #C2EEF7; margin-top: 5px; }
+
+/* Yazı */
+#circle1{ margin-right: 7px; margin-left: 2px; margin-top: 6px; float: right; display: inline; color:#005aff; font-size: 14px; font-weight: bold; width: max-content; }
+
+#circle2{
+    margin-right: 7px;
+    margin-left: 2px;
+    margin-top: 6px;
+    float: right;
+    display: inline;
+    color: #f59e50;
+    font-size: 14px;
+    font-weight: bold;
+    width: max-content;
+
+}
+
+#circle3{ margin-right: 2px; margin-left: 2px; margin-top: 6px; float: right; display: inline; color: #2893a6; font-size: 14px; font-weight: bold; width: max-content; }
+
+
+
+
+/* YÖNERGE KISMI */ 
+#yonerge{
+    margin-left: 12.49%;
+    background-color: rgb(251, 251, 251);
+    box-shadow: 3px 3px 9px 3px #ccc;
+}
+
+#yonerge ul{ list-style-type: none;  }
+
+#adim1{ border-radius: 7px; background-color: #c7d8f6; text-align: center; margin-left: 10%; margin-top: 10%; padding: 6px; box-shadow: 1px 1px 2px 1px #ccc;  }
+#ok { font-size:x-large; text-align: center; margin-left: 10%; margin-top: 4%;}
+
+
+#adimmavi{ border-radius: 7px; background-color: #c7d8f6; text-align: center;; margin-left: 10%; margin-top: 4%; padding: 6px; box-shadow: 1px 1px 2px 1px #ccc; }
+#adimyesil{ border-radius: 7px; background-color: #C2EEF7; text-align: center;  margin-left: 10%; margin-top: 4%; padding: 6px; box-shadow: 1px 1px 2px 1px #ccc; }
+
+#icadimmavi{ border-radius: 7px; background-color: #c7d8f6; text-align: center;   margin-bottom: 2%; margin-left: 4.16%; padding: 6px; box-shadow: 2px 2px 6px 1px #ccc; }
+#icadimsari{ border-radius: 7px; background-color: #F5EDC2; text-align: center;   margin-bottom: 2%; margin-left: 4.16%; padding: 6px; box-shadow: 2px 2px 6px 1px #ccc; }
+#icadimyesil{ border-radius: 7px; background-color: #C2EEF7; text-align: center;   margin-bottom: 2%; margin-left: 4.16%; padding: 6px; box-shadow: 2px 2px 6px 1px #ccc; }
+
+
+#icyonerge{  border-radius: 7px; background-color: white;  margin-left: 9%; margin-top: 4%; padding: 4px; box-shadow: 3px 3px 9px 3px #ccc;}
+#icyazı{ font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; padding: 6px; margin-left: 2%; }
+
+.bilgi-isareti {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-color: #fff;
+    border: 2px solid #000;
+    border-radius: 50%;
+    text-align: center;
+}
+  
+
+#adimlinkmavi{ text-decoration: none; font-family:"Source Sans Pro",Arial,Helvetica,sans-serif; }
+#adimlinkmavi:hover{ text-decoration: underline; }
+#adimlinkmavi:visited{ color: #005aff; }
+
+#adimlinkyesil{ text-decoration: none; font-family:"Source Sans Pro",Arial,Helvetica,sans-serif; }
+#adimlinkyesil:hover{ text-decoration: underline; }
+#adimlinkyesil:visited{ color: #2893a6; }
+
+#adimlinksari{ text-decoration: none; font-family:"Source Sans Pro",Arial,Helvetica,sans-serif; }
+#adimlinksari:hover{ text-decoration: underline; }
+#adimlinksari:visited{color: #f59e50;}
+
+#icalt{ margin: 2%; }
+
+/*  Footer  */
+
+#alt {margin-top: 5%; margin-bottom: 0px; background-color: #f6f9fe;}
+#altconteiner { margin-left: 8.33%; margin-top: 5%;}
+
+#altlogo{ width: 140px; margin-bottom:8%; }
+
+/* dik çizgi*/
+.vertical-line {
+    width: 1px;
+    height: 105px; 
+    background-color: #2263D9;
+    display: inline-block;
+    margin: 0 5px;
+    border-radius: 10px;
+  }
+
+#altacıklama{ margin: 3px 0px;}
+
+#iletlist{
+    list-style-type: none;
+    margin-top: 7px;
+}
+#iletlist li{
+    float: left;
+}
+#logo{
+    height: 45px;
+    padding: 2px 15px;
+}
+/* BURADAN SONRA ARTIK YENİ ŞEYLER ÖĞRENMEM GEREKTİĞİNİ ALDIM VE EĞİTİMLERE DEVAM EDİYORUM FOOTER KISMI ANLARSIN NE OLDUĞUNU 
+
+@media screen and (max-width=991.80)
+[]
+*/

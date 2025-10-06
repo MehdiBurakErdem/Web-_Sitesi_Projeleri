@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Hocalara Destek </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+
+</head>
+<body class="bg-body-secondary">
+    <div class=" container col-md-12 bg-secondary-subtle mt-3">
+        <div class="row align-items-center"  style="min-height: 94vh;">
+                        <div class="container mt-3 mb-3 col-md-4 bg-danger rounded">
+                                <form>
+                                    <div class="align-items-center card-header text-center m-auto ">
+                                        <div class="text-light fs-5 text-opacity-85"> Gelişmiş Optik Okuyucu </div>
+                                    </div>
+                                    <div class="form-floating col-12 mt-3">
+                                        <input type="text" class="form-control" id="cevapA" placeholder="Cevap Anahtarı" required>
+                                        <label for="cevapA"> Cevap Anahtarı </label>
+                                    </div>
+
+                                    <div class="form-floating col-12 mt-3">
+                                        <textarea class="form-control" id="Cevaplar" style="height: 100px" placeholder="Cevaplar" required></textarea>
+                                        <label for="Cevaplar"> Cevaplar </label>
+                                        <figcaption class="figure-caption text-light mt-1"> <ins> Lütfen boş satır oluşturmayın! </ins> </figcaption>
+                                    </div>
+
+                                    <button type="button" class="btn btn-dark col-12 mt-3 mb-2 " onclick="olusturTablo()"> Gönder </button>
+                                    <button type="button" class="btn btn-light col-12 mb-3" onclick="temizleSayfa()">Temizle</button>
+                                </form>
+     
+                        </div>
+                        <div id="tabloK" class="container  mt-3 mb-3 col-md-7 bg-danger rounded d-none">
+                            <table class="table table-dark table-striped table-hover table-bordered mt-3"  >
+                                    <thead>
+                                        <tr>
+                                            <th class="text-center"> Öğrenci Sayısı   </th>
+                                            <th class="text-center"> Soru Sayısı      </th>
+                                            <th class="text-center"> Sınıf Ortalaması </th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr  class="table-light">
+                                            <td class="text-center" id="OgrenciS"> İçerik 1</td>
+                                            <td class="text-center" id="TabloSoruS"   > İçerik 2</td>
+                                            <td class="text-center" id="SinifO"  > İçerik 3</td>
+                                    </tbody>
+                            </table>
+
+                            <table class="table table-light table-striped table-hover table-bordered mt-3" id="dinamikTablo" >
+                                <thead>
+                                    <tr class="table-dark">
+                                        <th class="text-center"> * </th>
+                                        <th class="text-center"> A </th>
+                                        <th class="text-center"> B </th>
+                                        <th class="text-center"> C </th>
+                                        <th class="text-center"> D </th>
+                                        <th class="text-center"> E </th>
+                                        <th class="text-center"> BOŞ </th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+
+                                </tbody>
+                            </table>  
+                        </div>
+        </div>
+    </div>
+    <div class="card-footer text-body-secondary text-center mb-0">
+        Mehdi Burak Erdem
+    </div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    <script>
+
+        function olusturTablo() {
+        
+        
+        // Cevap Anahtarını ve kişi sayısını ve cevapları alıyom 
+        var cevapA_Dizisi = document.getElementById("cevapA").value.toUpperCase().split('');
+        var soruSayisi = cevapA_Dizisi.length;
+
+        var cevaplarDizisi = document.getElementById("Cevaplar").value.toUpperCase().split('\n');
+        var kisiSayisi = cevaplarDizisi.length;
+        
+            // TABLOYU AÇIĞA ÇIKARMA
+            document.getElementById("tabloK").classList.toggle("d-none");
+            
+
+            // Kişi sayısında olan boşları silelim. '' şeyleri silecem
+            for (let i = 0; i < kisiSayisi; i++) {
+                if (cevaplarDizisi[i] == '') 
+                {
+                    cevaplarDizisi.splice(i, 1);
+                    kisiSayisi -= 1;
+                }
+            }
+    
+
+
+            // TABLOYU Oluşturma
+            var tbody = document.querySelector("#dinamikTablo tbody");
+
+            // Önceki içeriği temizle
+            tbody.innerHTML = "";
+
+            // Belirtilen sayıda satır oluştur
+            for (var i = 1; i <= soruSayisi; i++) {
+                var row = document.createElement("tr");
+
+                // 1. sütun: Soru
+                var soruCell = document.createElement("td");
+                soruCell.textContent = i + ". Soru";
+                row.appendChild(soruCell);
+                soruCell.classList.add("table-dark", "text-center");
+
+                // Diğer sütunlar: İçerik 1, İçerik 2, ..., İçerik 6
+                for (var j = 1; j <= 6; j++) {
+                    var icerikCell = document.createElement("td");
+                    icerikCell.textContent = "İçerik " + j;
+                    row.appendChild(icerikCell);
+                    icerikCell.classList.add("text-center");
+                    icerikCell.id = "cell_" + i + "_" + j;
+                }
+
+                // Satırı tbody'ye ekle
+                tbody.appendChild(row);
+            }
+
+
+
+            // Tablonun içini doldurma 1.
+            document.getElementById("OgrenciS").innerHTML = kisiSayisi;
+            document.getElementById("TabloSoruS").innerHTML = soruSayisi;
+            // Not Ortalaması her öğrencinin not ortalamsını bulalım.
+            var notlar = [];
+            var katsayi  = (100 /soruSayisi);
+                        //Notlara sıfır atayalım
+            for (let l = 0; l < kisiSayisi; l++) {
+                notlar[l] = 0;
+            }
+
+            for (let i = 0; i < kisiSayisi; i++) {
+              for (let j = 0; j < soruSayisi; j++){
+                if (cevaplarDizisi[i][j] == cevapA_Dizisi[j]) {
+                    notlar[i] += katsayi;
+                }
+              }
+            }
+            //sınıf ortalaması
+            var nottoplam = 0;
+            for (let l = 0; l < kisiSayisi; l++) {
+                nottoplam += parseInt(notlar[l]);
+            }
+            ortalama = (parseFloat(nottoplam) / parseFloat(kisiSayisi)).toFixed(2);
+            // Veee 1. tablonun son kısmı da dolar iş tamam
+            document.getElementById("SinifO").innerHTML = ortalama; 
+
+
+
+            // Tablonun içini doldurma 2.
+            // Sorular da ki şık dağılımları
+            var a=0, b=0, c=0, d=0, e=0,bos=0;
+            for (let i = 0; i < soruSayisi; i++) {
+                var a = 0, b = 0, c = 0, d = 0, e = 0, bos = 0;
+                for (let j = 0; j < kisiSayisi; j++) {
+                    // i hep sıfır j değişiyo yani kişiler değişiyo soru aynı 
+                    if (cevaplarDizisi[j][i] == 'A') {
+                        a++;
+                    }
+                    else if( cevaplarDizisi[j][i] == 'B') {
+                        b++;
+                    }
+                    else if( cevaplarDizisi[j][i] == 'C') {
+                        c++;
+                    }
+                    else if( cevaplarDizisi[j][i] == 'D') {
+                        d++;
+                    }
+                    else if( cevaplarDizisi[j][i] == 'E') {
+                        e++;
+                    }
+                    else{
+                        bos++;
+                    }
+                }
+                document.getElementById("cell_" + (i+1) + "_1").innerHTML = a;
+                document.getElementById("cell_" + (i+1) + "_2").innerHTML = b;
+                document.getElementById("cell_" + (i+1) + "_3").innerHTML = c;
+                document.getElementById("cell_" + (i+1) + "_4").innerHTML = d;
+                document.getElementById("cell_" + (i+1) + "_5").innerHTML = e;
+                document.getElementById("cell_" + (i+1) + "_6").innerHTML = bos;    
+            }
+
+            //Doğru olan şıkkın background yeşil yapma
+            for (let i = 0; i < soruSayisi; i++) {
+                if (cevapA_Dizisi[i] == 'A') {
+                    document.getElementById("cell_" + (i+1) + "_1").classList.add("shadow");
+                    document.getElementById("cell_" + (i+1) + "_1").classList.add("bg-success");
+                }
+                else if(cevapA_Dizisi[i] == 'B'){
+                    document.getElementById("cell_" + (i+1) + "_2").classList.add("shadow");
+                    document.getElementById("cell_" + (i+1) + "_2").classList.add("bg-success");
+                }
+                else if(cevapA_Dizisi[i] == 'C'){
+                    document.getElementById("cell_" + (i+1) + "_3").classList.add("shadow");
+                    document.getElementById("cell_" + (i+1) + "_3").classList.add("bg-success");
+                }
+                else if(cevapA_Dizisi[i] == 'D'){
+                    document.getElementById("cell_" + (i+1) + "_4").classList.add("shadow");
+                    document.getElementById("cell_" + (i+1) + "_4").classList.add("bg-success");
+                }
+                else{
+                    document.getElementById("cell_" + (i+1) + "_5").classList.add("shadow");
+                    document.getElementById("cell_" + (i+1) + "_5").classList.add("bg-success");
+                }
+            }
+
+
+
+        }
+    
+    
+    function temizleSayfa() 
+    {
+        location.reload();
+    }
+
+    </script>
+</body>
+</html>

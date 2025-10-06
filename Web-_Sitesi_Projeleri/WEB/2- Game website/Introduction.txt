@@ -1,0 +1,5 @@
+Oyun geliştirme alanında kendimi geliştirmek ve oyun üretmek istiyordum. Bu süreçte ki tüm gelişimleri bu web sitesinden paylaşacaktım. Ve oyun yayınlandığın da, oyunun yapılma süresince hangi aşamalardan geçtiği, oyuncular tarafından açıkça görülecekti.
+
+ İndex.html dosyası ile ana sayfayı görebilirsiniz, yarı da kalan bir çalışma oldu...
+
+SAYGILAR

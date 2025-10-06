@@ -1,0 +1,223 @@
+*{
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+
+/* Izgara */
+.col-1{width: 8.33%;}
+.col-2{width: 16.66%;}
+.col-3{width: 25%;}
+.col-4{width: 33.33%;}
+.col-5{width: 41.66%;}
+.col-6{width: 50%;}
+.col-7{width: 58.33%;}
+.col-8{width: 66.66%;}
+.col-9{width: 75%;}
+.col-10{width: 83.33%;}
+.col-11{width: 91.66%;}
+.col-12{width: 100%;}
+
+/* col kenara yasla */
+[class*="col-"]{
+    float: left;
+}
+
+/* alt satıra geçmesi için*/
+.row::after{
+    content: "";
+    clear: both;
+    display: table;
+}
+
+/* Eğer ekran çok küçülürse mesela telefon ekranı*/
+@media screen and (max-width:768px) {
+    [class*="col-"]{width: 100%;}
+}
+
+body{
+    background-color: antiquewhite;
+}
+
+                                      /* Buyuk resimin içi*/
+
+  /* rgb içine yazılan son değer opacity değeridir ve etiketin içinceki yazaıların saydamlığıyla oynamayız bu şekilde*/
+
+#ustmenu{
+    min-height: 50px;
+    position: absolute;
+    z-index: 1;
+    background-color: rgb(255, 255, 255, 0.5);
+}
+
+#iletlist{
+    float: right;
+    list-style-type: none;
+    margin: 7px 5px;
+}
+#iletlist li{
+    float: right;
+}
+#logo{
+    height: 30px;
+    padding: 2px 5px 2px 10px;
+}
+
+#logolink:hover{
+    padding: 0px 2px;
+}
+
+
+/* nav kısmı sol üst */
+#navkısmı{
+    position: absolute;
+    z-index: 1;
+    float: center;
+    margin-top: 10px;
+}
+
+#navul{
+    list-style-type: none;
+}
+#navli{
+    background-color: rgb(152, 169, 186);
+    border-radius: 2px;
+    float: left;
+    margin: 5px 7px;
+    font-weight: bolder;
+    padding: 2px;
+}
+
+#navlink:link{
+    color: navy;
+    text-decoration: none;
+}
+#navlink:visited{
+    color: navy;
+}
+
+#navlink:hover{
+    background-color: navy;
+    padding: 5px;
+    box-shadow: 5px 5px 10px rgb(36, 124, 247);
+    color: rgb(36, 124, 247);
+    text-decoration: underline;
+}
+
+
+
+                /* Tablo alanı*/
+
+#baslık{
+    border-style: dashed;
+    border-width: 3px 3px 0px 3px;
+    position: relative;
+    float: none;
+    margin: auto;
+    z-index: 1;
+    width: 332px;
+    margin-top: 15%;
+    background-color: rgb(36, 124, 247,0.960);
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-shadow: 5px 5px 10px rgba(9, 49, 110);
+}
+
+
+#tablealanı{
+    position: absolute;
+    float:none;
+    height: 100%;
+    background-image: url(Foto/Arkaplan.jpg);
+    background-position: center;
+}
+
+#table{
+    position: relative;
+    border-style: dashed;
+    border-color: navy;
+    border-width: 3px;
+    margin:auto;
+    background-color: rgba(9, 49, 110, 0.960);
+    height: 50px;
+}
+
+
+#tablealanı td{
+    height: 45px;
+    
+}
+#tablealanı td label{
+    border-style: solid;
+    padding: 4px 15px;
+    height: 45px;
+    font-weight: bolder;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 2px;
+    background-color: rgb(36, 124, 247);
+}
+
+
+#tablealanı input,textarea{
+    color: navy;
+    font-weight: bold;
+    margin: 5px 5px 5px 0px;
+    height: 25px;
+    border-width: 3px;
+    border-color: navy;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/*RADİO*/
+#tablealanı #memnun{
+    margin: 5px 14px;
+    padding: 3px;
+
+}
+
+#tablealanı #memnunyazısı{
+    color:  navy;
+    position: relative;
+    top: -7px;
+    left: -14px;
+    background-color: rgb(36, 124, 247);
+    border-style: solid;
+    border-width: 3px 3px 3px 2px ;
+    padding:  2px 1px ;
+}
+
+
+/*SUBMİT RESET*/
+.butonlar{
+    padding: 3px 5px;
+    float: right;
+    
+}
+.butonlar:hover{
+    border-color: darkgreen;
+    color: navy;
+    background-color: rgb(83, 119, 130);
+}
+.butonlar:active{
+    background-color:rgb(22, 84, 170);
+}
+
+
+
+
+
+                                            /* Footer */
+                                        
+footer{
+    text-align: center;
+    background-color: whitesmoke;
+    position: absolute;
+    z-index: 0;
+    bottom: 0px;
+
+}
+#footeryazısı{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    font-size: small;
+}

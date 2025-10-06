@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="index.css">
+</head>
+<body>
+    <div id="bigcontent">
+        <h2 id="baslik"> Ortalama Hesaplama</h2>
+        <table id="tablea">
+            <form name="myform" onsubmit="return hesapla()">
+                <tr>
+                    <td class="formel_1"> <label id="Ders" > Dersin Adı </label> </td>
+                    <td class="formel"> <select name="Ders" id="Ders" class="formin22"> <option value="Matematik 1 "> Matematik </option><option value="Fizik"> Fizik </option><option value="Kimya"> Kimya </option><option value="Edebiyat"> Edebiyat </option><option value="İnkilap"> İnkilap </option><option value="Programlama"> Programlama D. </option><option value="İntorduction"> İntorduction C.E </option> </select> </td>
+                </tr>
+                <tr>
+                    <td class="formel_1"> <label for="viz1"> 1.Vize Notu </label> </td>
+                    <td class="formel"> <input type="number" id="viz1" name="viz1" class="formin2" autofocus required> </td>
+                </tr>
+                <tr>
+                    <td class="formel_1"> <label for="viz2" > 2.Vize Notu </label> </td>
+                    <td class="formel"> <input type="number" name="viz2" id="viz2" class="formin2" autofocus required> </td>
+                </tr>
+                <tr>
+                    <td class="formel_1"> <label for="final" > Final Notu </label> </td>
+                    <td class="formel"> <input type="number" name="final" id="final" class="formin2" autofocus required> </td>
+                </tr>
+                <tr>
+                    <td class="formel_button"> <input id="button" type="submit" value="Hesapla"><input id="button"  type="reset" value="Temizle">  </td>
+                    <td class="formel"> <p class="formin22" name="output" id="output">  </p> </td>
+                </tr>
+            </form>
+        </table>
+        <hr id="hr">
+        <ul id="kayit">
+            <li class="sol" id="Dersadi"> Ders </li>
+            <li class="sol2" id="Ort"> Ortalama </li>
+
+            <li class="sol" id="Dersadi"> Ders </li>
+            <li class="sol2" id="Ort"> Ortalama </li>
+
+            <li class="sol" id="Dersadi"> Ders </li>
+            <li class="sol2" id="Ort"> Ortalama </li>
+
+            <li class="sol" id="Dersadi"> Ders </li>
+            <li class="sol2" id="Ort"> Ortalama </li>
+
+            <li class="sol" id="Dersadi"> Ders </li>
+            <li class="sol2" id="Ort"> Ortalama </li>
+
+            <li class="sol" id="Dersadi"> Ders </li>
+            <li class="sol2" id="Ort"> Ortalama </li>
+
+            <li class="sol" id="Dersadi"> Ders </li>
+            <li class="sol2" id="Ort"> Ortalama </li>
+
+
+
+            <li class="gort" id="Dersadi"> Genel Ortalama </li>
+            <li class="gort2" id="Ort"> Ortalama </li>
+        </ul>   
+ 
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

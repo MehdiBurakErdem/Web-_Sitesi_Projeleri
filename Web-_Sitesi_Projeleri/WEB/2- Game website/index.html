@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Game developer junior </title>
+        <meta name="description" content="the website that introduce myself, There is my portfolio about my game progress and learned skins">
+        <meta name="keyword" content="Yazilimci, kişisel website, game developer, my portfolio, games">
+        <meta charset="Utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="row">
+            <content id="kisasoz" class="col-6">
+
+                <nav class="col-12">
+                    <div class="desktop">
+                        <ul>
+                        <li id="left"><a href="resume.html">Resume</a></li>
+                        <li id="left"><a href="home.html">Home</a></li>
+                        <li id="right"><a href="contact.html">Contact</a></li>
+                        <li id="right"><a href="game_portf.html">Game Portfolio</a></li>
+                        <li id="right"><a href="progress.html">Progress </a></li>
+                        </ul>
+                    </div>
+                </nav>
+                <div class="mobile">
+                    <button class="hamburger" onclick="gizleGoster('show');"> ☰ </button>
+                    <nav id="show" class="mblnav" style="display: none;">
+                        <ul class="mblul">
+                            <li id="mblileft"><a href="home.html"> Home </a></li>
+                            <li id="mbli"><a href="contact.html">Contact</a></li>
+                            <li id="mbli"><a href="game_portf.html">Game Portfolio</a></li>
+                            <li id="mbli"><a href="progress.html">Progress </a></li>
+                            <li id="mbli"><a href="resume.html">Resume</a></li>
+                        </ul>
+                    </nav>
+                 </div>
+
+                <incontent class="col-12">
+                    <h2 id="incontenth"> Mehdi Burak Erdem</h2>
+                    <p id="incontentp"> Ben şuan hayat üniversitesin de okumaktayım. Kendimi software ilan edip oyun sektöründe bilgi edinip sizinle ilerlememi
+                        günlük olarak paylaşacağım sonrasında bitirdiğim projeleri veya oyunların aşama aşama ilerlemesini görmenizi sağlayıp oynadığınız oyunun
+                        yapım aşamasında ne gibi adımlarla son haline gelmiş görmüş olacaksınız. Evet yukarıdan istediğiniz sayfaya gidebilirsiniz. Dikkat herşeyin
+                        İngilizce olduğu için buradan sonra ingilizce devam edeceğiz ben de türkçe devam etmek isterdim fakat bazı kavramlar türkçeye tam manasıyla
+                        geçemiyor. 
+                        <br> Haydi Başlayalım <br> ...
+                    </p>
+                </incontent>    
+                <div id="player"></div>
+            </content>
+
+            <content  class="col-6">
+                <div id="imgkismi">
+                    <img id="img" src="Images/1484861.png">
+                </div>
+                <div id="sayackismi">
+                    <h1 id="sayacgun" >  </h1>
+                    <h1 id="sayacsaat" >  </h1>
+                </div>
+            </content>
+        </div>
+        <footer class="row">
+            <p id="footp"> Hiçbir hak yoktur :) Kolay gelsin </p>
+        </footer>
+
+    </body>
+    <script>
+        function gizleGoster(ID) {
+        var secilenID = document.getElementById(ID);
+        if (secilenID.style.display == "none") {
+            secilenID.style.display = "";
+        } else {
+            secilenID.style.display = "none";
+        }
+        }
+
+        function updateTimer() {
+        var startTime = new Date('2003-09-11T00:00:00'); // Replace with your desired start date and time
+        var currentTime = new Date();
+        var elapsedTime = currentTime - startTime;
+
+        var milliseconds = Math.abs(elapsedTime);
+        var seconds = Math.floor(milliseconds / 1000);
+        var minutes = Math.floor(seconds / 60);
+        var hours = Math.floor(minutes / 60);
+        var days = Math.floor(hours / 24);
+
+        var years = Math.floor(days / 365);
+        var months = Math.floor((days % 365) / 30);
+
+        days = Math.floor(days % 365);
+        months = months % 12;
+        hours = hours % 24;
+        minutes = minutes % 60;
+        seconds = seconds % 60;
+
+        document.getElementById('sayacgun').textContent ='Days: ' + years + ' : ' + months + ' : ' + days ;
+        document.getElementById('sayacsaat').textContent ='Hours: ' + hours + ' : ' + minutes + ' : ' + seconds ;
+
+    }
+    updateTimer();
+    setInterval(updateTimer, 1000);
+    
+    </script>
+</html>

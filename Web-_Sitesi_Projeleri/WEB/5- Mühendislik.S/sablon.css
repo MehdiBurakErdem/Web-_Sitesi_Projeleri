@@ -1,0 +1,235 @@
+*{
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+
+/* Izgara */
+.col-1{width: 8.33%;}
+.col-2{width: 16.66%;}
+.col-3{width: 25%;}
+.col-4{width: 33.33%;}
+.col-5{width: 41.66%;}
+.col-6{width: 50%;}
+.col-7{width: 58.33%;}
+.col-8{width: 66.66%;}
+.col-9{width: 75%;}
+.col-10{width: 83.33%;}
+.col-11{width: 91.66%;}
+.col-12{width: 100%;}
+
+/* col kenara yasla */
+[class*="col-"]{
+    float: left;
+}
+
+/* alt satıra geçmesi için*/
+.row::after{
+    content: "";
+    clear: both;
+    display: table;
+}
+
+/* Eğer ekran çok küçülürse mesela telefon ekranı*/
+@media screen and (max-width:768px) {
+    [class*="col-"]{width: 100%;}
+}
+
+body{
+    background-color: antiquewhite;
+}
+
+                                      /* Buyuk resimin içi*/
+
+#arkaplan{
+    z-index: -1;
+}
+  /* rgb içine yazılan son değer opacity değeridir ve etiketin içinceki yazaıların saydamlığıyla oynamayız bu şekilde*/
+
+#ustmenu{
+    min-height: 50px;
+    position: absolute;
+    background-color: rgb(255, 255, 255, 0.5);
+    position: fixed;
+    z-index: 1;
+}
+
+#iletlist{
+    float: right;
+    list-style-type: none;
+    margin: 7px 5px;
+}
+#ustmenu li{
+    float: left;
+}
+#logo{
+    height: 30px;
+    padding: 2px 5px 2px 10px;
+}
+
+#logolink:hover{
+    padding: 0px 2px;
+}
+
+
+/* nav kısmı sol üst */
+#navkısmı{
+    position: absolute;
+    position: fixed;
+    z-index: 1;
+    float: center;
+    margin-top: 10px;
+}
+
+#navul{
+    list-style-type: none;
+}
+#navli{
+    float: left;
+    margin: 5px 7px;
+    font-weight: bolder;
+}
+
+#navlink:link{
+    color: navy;
+    text-decoration: none;
+}
+#navlink:visited{
+    color: navy;
+}
+
+#navlink:hover{
+    background-color: lightslategray;
+    padding: 5px;
+    box-shadow: 5px 5px 10px navajowhite;
+    color: navajowhite;
+    text-decoration: underline;
+}
+
+
+
+/* BUYUK BASLIK*/
+#Buyukbaslıkalanı{
+    position: absolute;
+    z-index: 0;
+    margin-top: 21%;
+}
+
+#Buyukbaslıkyazısı{
+    font-size: 75px;
+    text-align: center;
+    color: floralwhite;
+}
+
+
+
+
+
+                                            /* ALT KISIM */
+
+/* REKLAM */
+#ustreklam{
+    text-align: center;
+    height: 100px;
+    margin: 5px 0px;
+    background-color: darkgoldenrod;
+}         
+
+#yanreklam{
+    text-align: center;
+    background-color: darkgoldenrod;
+    min-height: 500px;
+}
+
+
+/* içerik */
+#ortakısım{
+    min-height: 500px;
+    margin-top: 5px;
+
+}
+#ıcerıkalanı{
+    min-height: 2000px;
+    padding: 2%;
+    background-image: url(Foto/backgroundtext.jpg);
+    background-size: contain;
+}
+
+#baslık1, #baslık2, #baslık3, #baslık4, #baslık5, #baslık6, #baslık7, #baslık8{
+    color: navy;
+    font-weight: bolder;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 2px;
+    text-align: center;
+}
+
+#tanım1, #tanım2, #tanım3, #tanım4, #tanım5, #tanım6, #tanım7, #tanım8{
+    margin-top: 5px;
+    text-indent: 15px;
+    font-size: larger;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.foto1, .foto3, .foto5, .foto7{
+    float: left;
+    margin-right: 8px;
+    border-radius: 10px;
+    width: 45%;
+    height: auto;
+
+}
+
+.foto2, .foto4, .foto6, .foto8{
+    float: right;
+    margin-left: 8px;
+    border-radius: 10px;
+    width: 45%;
+    height: auto;
+}
+
+/* Sayfanın başına dön linki*/
+
+#sayfabasılink{
+    float: right;
+    border-style: solid;
+    border-color: rgb(3, 72, 132);
+    padding: 2px;
+    position: relative;
+    right: -3%;
+}
+#sayfabasılink:link{
+    color: rgb(3, 72, 132);
+    text-decoration: none;
+}
+#sayfabasılink:visited{
+    color: rgb(3, 72, 132);
+    text-decoration: none;
+}
+#sayfabasılink:hover{
+    border-style: solid;
+    border-radius: 10px;
+    border-color: navy;
+    color: navy;
+    font-weight: bold;
+    text-decoration: underline;
+    box-shadow: 5px 5px 10px rgba(28, 77, 121, 0.5)
+}
+#sayfabasılink:active{
+    color: rgb(169, 19, 19);
+    border-style: solid;
+    border-radius: 10px;
+    border-color: rgb(91, 15, 15);
+}
+
+
+                                            /* Footer */
+footer{
+    text-align: center;
+    background-color: whitesmoke;
+}
+#footeryazısı{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    font-size: small;
+}

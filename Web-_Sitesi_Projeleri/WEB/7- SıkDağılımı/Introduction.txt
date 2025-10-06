@@ -1,0 +1,3 @@
+1.Sınıfta Gerçek bir problem üzerine bu web sitesini kendim yaptım. Kimya 1 Dersi hocamın optikleri okuduktan sonra gelen cevaplarda, hangi sorularda ki şık dağılımı teker teker saydığını ve kaç kişinin o soruyu doğru cevap verdiğini kaç kişinin yanlış cevapladığını bölüme bildirmesi gerektiğini ve bu sürecin çok zaman aldığını derste söylemesi üzerine tasarladım. 
+
+ Ve proje bittikten sonra hocama söyledim, bakarız dedi ama ben de çok üstüne düşmedim çünkü kendim tatmin olmuştum(Proje sürecinde ki gelişimim)... 
